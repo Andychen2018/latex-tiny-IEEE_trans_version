@@ -226,7 +226,6 @@ latex-tiny-IEEE_trans_version/
 
 1. 查看 [Issues](https://github.com/Andychen2018/latex-tiny-IEEE_trans_version/issues) 中的已知问题
 2. 创建新的 [Issue](https://github.com/Andychen2018/latex-tiny-IEEE_trans_version/issues/new) 描述问题
-3. 发送邮件至: czqncepu@126.com
 
 ---
 

@@ -1,0 +1,171 @@
+\documentclass[conference]{IEEEtran}
+
+% 必要的包
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{multirow}
+
+% 文档信息
+\title{IEEE Conference Paper Template\\Using Docker LaTeX Environment}
+
+\author{
+\IEEEauthorblockN{Author Name}
+\IEEEauthorblockA{Department of Engineering\\
+University Name\\
+City, Country\\
+Email: author@university.edu}
+\and
+\IEEEauthorblockN{Second Author}
+\IEEEauthorblockA{Another Department\\
+Another University\\
+City, Country\\
+Email: second@university.edu}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This document demonstrates the IEEE conference paper template using the Docker-based LaTeX compilation environment. The environment includes all necessary packages for IEEE format papers, mathematical equations, figures, tables, and citations. This template can be used as a starting point for IEEE conference submissions.
+\end{abstract}
+
+\begin{IEEEkeywords}
+LaTeX, Docker, IEEE, Template, Conference Paper
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+This document serves as a template for IEEE conference papers compiled using the Docker-based LaTeX environment. The environment provides a consistent and portable way to compile IEEE format papers without requiring local LaTeX installations.
+
+\subsection{Key Features}
+
+The Docker environment includes:
+\begin{itemize}
+\item Complete TinyTeX installation with IEEE packages
+\item IEEE transaction and conference templates (\texttt{ieeetran})
+\item Mathematical typesetting packages (AMS packages)
+\item Graphics and table support (\texttt{graphicx}, \texttt{booktabs})
+\item Citation and reference management (\texttt{cite}, \texttt{natbib})
+\item Hyperlink support (\texttt{hyperref})
+\end{itemize}
+
+\section{Mathematical Expressions}
+
+The environment supports complex mathematical expressions:
+
+\begin{equation}
+E = mc^2
+\label{eq:einstein}
+\end{equation}
+
+\begin{equation}
+\nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t}
+\label{eq:maxwell}
+\end{equation}
+
+Matrix operations are also supported:
+\begin{equation}
+\mathbf{A} = \begin{bmatrix}
+a_{11} & a_{12} & \cdots & a_{1n} \\
+a_{21} & a_{22} & \cdots & a_{2n} \\
+\vdots & \vdots & \ddots & \vdots \\
+a_{m1} & a_{m2} & \cdots & a_{mn}
+\end{bmatrix}
+\label{eq:matrix}
+\end{equation}
+
+\section{Tables and Figures}
+
+\subsection{Tables}
+
+Table \ref{tab:comparison} shows a comparison of different methods.
+
+\begin{table}[htbp]
+\caption{Performance Comparison}
+\begin{center}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Method} & \textbf{Accuracy (\%)} & \textbf{Time (s)} & \textbf{Memory (MB)} \\
+\hline
+Method A & 95.2 & 1.2 & 128 \\
+\hline
+Method B & 97.8 & 2.1 & 256 \\
+\hline
+Method C & 96.5 & 1.8 & 192 \\
+\hline
+\textbf{Proposed} & \textbf{98.3} & \textbf{1.5} & \textbf{160} \\
+\hline
+\end{tabular}
+\label{tab:comparison}
+\end{center}
+\end{table}
+
+\subsection{Enhanced Tables}
+
+Using the \texttt{booktabs} package for better formatting:
+
+\begin{table}[htbp]
+\caption{Enhanced Table Format}
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Parameter} & \textbf{Value} & \textbf{Unit} \\
+\midrule
+Learning Rate & 0.001 & - \\
+Batch Size & 32 & samples \\
+Epochs & 100 & iterations \\
+Dropout Rate & 0.2 & - \\
+\bottomrule
+\end{tabular}
+\label{tab:parameters}
+\end{center}
+\end{table}
+
+\section{Citations and References}
+
+The environment supports proper citation formatting \cite{sample2023}. Multiple citations can be grouped together \cite{sample2023,example2024,docker2024}.
+
+\section{Algorithms and Code}
+
+For algorithms and code listings, the environment includes support for:
+\begin{itemize}
+\item \texttt{algorithmic} package for pseudocode
+\item \texttt{listings} package for source code
+\item \texttt{algorithm} package for algorithm environments
+\end{itemize}
+
+\section{Conclusion}
+
+This IEEE LaTeX Docker environment provides a complete solution for compiling IEEE format papers. It eliminates the need for local LaTeX installations and ensures consistent results across different systems. The environment is particularly useful for:
+
+\begin{enumerate}
+\item Collaborative research projects
+\item Continuous integration workflows
+\item Cross-platform development
+\item Reproducible document compilation
+\end{enumerate}
+
+\section*{Acknowledgment}
+
+The authors would like to thank the open-source community for providing the tools and packages that make this environment possible, including TinyTeX, Docker, and the IEEE LaTeX templates.
+
+\begin{thebibliography}{1}
+
+\bibitem{sample2023}
+A. Sample and B. Example, ``A comprehensive study of LaTeX compilation in containerized environments,'' \emph{IEEE Transactions on Documentation}, vol. 15, no. 3, pp. 123--135, Mar. 2023.
+
+\bibitem{example2024}
+C. Docker and D. Container, ``Portable document compilation using containerization,'' in \emph{Proc. IEEE Conf. Software Engineering}, New York, NY, USA, 2024, pp. 456--467.
+
+\bibitem{docker2024}
+E. LaTeX and F. Template, ``Modern approaches to academic document preparation,'' \emph{Journal of Academic Computing}, vol. 8, no. 2, pp. 78--92, Jun. 2024.
+
+\end{thebibliography}
+
+\end{document}

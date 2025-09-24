@@ -1,0 +1,33 @@
+{
+  "packages": [
+    "latexmk",
+    "geometry", 
+    "xcolor", 
+    "graphicx", 
+    "hyperref",
+    "amsmath", 
+    "amssymb", 
+    "amsfonts",
+    "titlesec", 
+    "fontspec",
+    "babel", 
+    "biblatex", 
+    "csquotes",
+    "ieeetran",
+    "cite",
+    "url",
+    "booktabs",
+    "multirow",
+    "array",
+    "subfigure",
+    "caption",
+    "algorithmic",
+    "algorithm",
+    "listings",
+    "color",
+    "fancyhdr",
+    "setspace",
+    "natbib"
+  ],
+  "fonts": []
+}

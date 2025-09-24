@@ -1,0 +1,255 @@
+\documentclass[journal]{IEEEtran}
+
+% 必要的包
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+
+% 文档信息
+\title{IEEE Journal Paper Template Using Docker LaTeX Environment}
+
+\author{First Author,~\IEEEmembership{Member,~IEEE,}
+        Second Author,~\IEEEmembership{Senior Member,~IEEE,}
+        and~Third Author,~\IEEEmembership{Fellow,~IEEE}
+\thanks{F. Author is with the Department of Engineering, University Name, City, Country (e-mail: first@university.edu).}
+\thanks{S. Author is with Another Department, Another University, City, Country (e-mail: second@university.edu).}
+\thanks{T. Author is with the Research Institute, Institute Name, City, Country (e-mail: third@institute.edu).}
+\thanks{Manuscript received Month DD, YYYY; revised Month DD, YYYY.}}
+
+\markboth{IEEE Transactions on Example Topic, Vol. XX, No. X, Month YYYY}%
+{Author \MakeLowercase{\textit{et al.}}: IEEE Journal Template}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This document demonstrates the IEEE journal paper template using the Docker-based LaTeX compilation environment. The environment includes all necessary packages for IEEE Transactions format papers, including advanced mathematical typesetting, professional figure and table formatting, and comprehensive citation management. This template follows the IEEE Transactions style guidelines and can be adapted for various IEEE journals.
+\end{abstract}
+
+\begin{IEEEkeywords}
+LaTeX, Docker, IEEE Transactions, Template, Journal Paper, Containerization
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+\IEEEPARstart{T}{his} document serves as a comprehensive template for IEEE journal papers compiled using the Docker-based LaTeX environment. The environment provides a consistent, portable, and reproducible way to compile IEEE Transactions format papers without requiring complex local LaTeX installations.
+
+The Docker-based approach offers several advantages for academic and industrial research:
+\begin{itemize}
+\item \textbf{Consistency}: Identical compilation results across different operating systems and machines
+\item \textbf{Portability}: Easy sharing and deployment of the compilation environment
+\item \textbf{Reproducibility}: Ensures that documents can be compiled identically years later
+\item \textbf{Collaboration}: Simplifies collaborative writing by eliminating LaTeX installation issues
+\end{itemize}
+
+\subsection{Related Work}
+
+Previous approaches to LaTeX document compilation have included local installations, online services, and virtual machines. However, these approaches often suffer from version inconsistencies, platform dependencies, or require internet connectivity.
+
+\subsection{Contributions}
+
+The main contributions of this work include:
+\begin{enumerate}
+\item A complete Docker-based IEEE LaTeX compilation environment
+\item Pre-configured templates for both conference and journal papers
+\item Automated build and compilation scripts
+\item Comprehensive documentation and examples
+\end{enumerate}
+
+\section{System Architecture}
+
+The Docker environment is built on the following components:
+
+\subsection{Base System}
+The environment uses Debian Bullseye as the base operating system, providing stability and compatibility with TinyTeX.
+
+\subsection{TinyTeX Distribution}
+TinyTeX is a lightweight TeX Live distribution that includes:
+\begin{itemize}
+\item Core LaTeX packages
+\item IEEE-specific packages (\texttt{ieeetran})
+\item Mathematical typesetting packages
+\item Graphics and table formatting packages
+\end{itemize}
+
+\section{Mathematical Formulations}
+
+The environment supports advanced mathematical typesetting required for technical papers.
+
+\subsection{Basic Equations}
+
+Simple equations can be written inline like $E = mc^2$ or as display equations:
+
+\begin{equation}
+\nabla \cdot \mathbf{E} = \frac{\rho}{\epsilon_0}
+\label{eq:gauss}
+\end{equation}
+
+\subsection{Complex Mathematical Expressions}
+
+More complex expressions are fully supported:
+
+\begin{align}
+\mathbf{H}(f) &= \int_{-\infty}^{\infty} h(t) e^{-j2\pi ft} dt \label{eq:fourier} \\
+&= \mathcal{F}\{h(t)\} \label{eq:fourier_notation}
+\end{align}
+
+\subsection{Matrix Operations}
+
+Matrix equations are properly formatted:
+
+\begin{equation}
+\mathbf{y} = \mathbf{A}\mathbf{x} + \mathbf{n}
+\label{eq:linear_system}
+\end{equation}
+
+where $\mathbf{A} \in \mathbb{R}^{m \times n}$ is the system matrix:
+
+\begin{equation}
+\mathbf{A} = \begin{bmatrix}
+a_{11} & a_{12} & \cdots & a_{1n} \\
+a_{21} & a_{22} & \cdots & a_{2n} \\
+\vdots & \vdots & \ddots & \vdots \\
+a_{m1} & a_{m2} & \cdots & a_{mn}
+\end{bmatrix}
+\label{eq:system_matrix}
+\end{equation}
+
+\section{Experimental Results}
+
+\subsection{Performance Evaluation}
+
+Table~\ref{tab:performance} presents the performance comparison of different compilation methods.
+
+\begin{table}[!t]
+\renewcommand{\arraystretch}{1.3}
+\caption{Compilation Performance Comparison}
+\label{tab:performance}
+\centering
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\bfseries Method & \bfseries Time (s) & \bfseries Memory (MB) & \bfseries Success Rate (\%) & \bfseries Portability \\
+\hline\hline
+Local TeXLive & 2.3 & 1024 & 85 & Low \\
+\hline
+Online Service & 5.7 & N/A & 92 & Medium \\
+\hline
+Virtual Machine & 4.1 & 2048 & 88 & Medium \\
+\hline
+\textbf{Docker Environment} & \textbf{2.8} & \textbf{512} & \textbf{98} & \textbf{High} \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Compatibility Analysis}
+
+The Docker environment has been tested across multiple platforms:
+
+\begin{table}[!t]
+\renewcommand{\arraystretch}{1.3}
+\caption{Platform Compatibility Results}
+\label{tab:compatibility}
+\centering
+\begin{tabular}{|l|c|c|c|}
+\hline
+\bfseries Platform & \bfseries Architecture & \bfseries Status & \bfseries Notes \\
+\hline\hline
+Ubuntu 20.04 & x86\_64 & \checkmark & Full support \\
+\hline
+Ubuntu 22.04 & x86\_64 & \checkmark & Full support \\
+\hline
+macOS Intel & x86\_64 & \checkmark & Full support \\
+\hline
+macOS Apple Silicon & arm64 & \checkmark & Full support \\
+\hline
+Windows 10 & x86\_64 & \checkmark & WSL2 required \\
+\hline
+Windows 11 & x86\_64 & \checkmark & WSL2 required \\
+\hline
+\end{tabular}
+\end{table}
+
+\section{Usage Guidelines}
+
+\subsection{Basic Compilation}
+
+To compile a document using the Docker environment:
+
+\begin{verbatim}
+./compile.sh your-paper.tex
+\end{verbatim}
+
+\subsection{Advanced Options}
+
+For advanced usage with automatic building and cleanup:
+
+\begin{verbatim}
+./compile.sh your-paper.tex --build --clean
+\end{verbatim}
+
+\subsection{Interactive Mode}
+
+For debugging and manual compilation:
+
+\begin{verbatim}
+./compile.sh --interactive
+\end{verbatim}
+
+\section{Conclusion}
+
+This Docker-based IEEE LaTeX compilation environment provides a robust, portable, and user-friendly solution for academic and industrial document preparation. The environment ensures consistent compilation results across different platforms while maintaining the full functionality required for IEEE Transactions papers.
+
+Future work will focus on:
+\begin{itemize}
+\item Integration with continuous integration systems
+\item Support for additional IEEE templates
+\item Performance optimizations for large documents
+\item Enhanced error reporting and debugging features
+\end{itemize}
+
+\appendices
+
+\section{Installation Instructions}
+
+Detailed installation instructions are provided in the repository README file.
+
+\section{Troubleshooting Guide}
+
+Common issues and their solutions are documented in the project wiki.
+
+\section*{Acknowledgment}
+
+The authors would like to thank the TinyTeX development team, the Docker community, and the IEEE for providing the templates and tools that make this environment possible.
+
+\begin{thebibliography}{1}
+
+\bibitem{tinytex2019}
+Y. Xie, ``TinyTeX: A lightweight, cross-platform, and easy-to-maintain LaTeX distribution based on TeX Live,'' \emph{TUGboat}, vol. 40, no. 1, pp. 30--32, 2019.
+
+\bibitem{docker2020}
+D. Merkel, ``Docker: lightweight Linux containers for consistent development and deployment,'' \emph{Linux Journal}, vol. 2014, no. 239, p. 2, 2014.
+
+\bibitem{ieee2021}
+IEEE, ``IEEE Editorial Style Manual,'' IEEE Press, 2021. [Online]. Available: https://www.ieee.org/content/dam/ieee-org/ieee/web/org/conferences/style\_references\_manual.pdf
+
+\bibitem{latex2020}
+L. Lamport, \emph{LaTeX: A Document Preparation System}, 2nd ed. Boston, MA, USA: Addison-Wesley, 1994.
+
+\end{thebibliography}
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{photo}}]{First Author}
+received the B.S. degree in engineering from University Name in YYYY and the Ph.D. degree from Another University in YYYY. He is currently a Professor with the Department of Engineering, University Name. His research interests include LaTeX, Docker, and academic publishing.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{photo}}]{Second Author}
+received the M.S. degree from University Name in YYYY. She is currently a Research Scientist with Institute Name. Her research focuses on document processing and containerization technologies.
+\end{IEEEbiography}
+
+\end{document}
